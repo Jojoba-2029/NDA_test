@@ -1,0 +1,15 @@
+node_modules/
+supabase/.temp/
+.yarn/
+*.zip
+*.7z
+/docs/TODO.md
+02. Тестовое задание*
+dist/
+.data/
+.env*
+!.env.example
+*.local
+*.log
+test-results/
+playwright-report/
